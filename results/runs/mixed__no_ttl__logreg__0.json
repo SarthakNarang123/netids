@@ -1,0 +1,83 @@
+{
+ "protocol": "mixed",
+ "variant": "no_ttl",
+ "model": "logreg",
+ "seed": 0,
+ "n_fit": 300000,
+ "fit_attacks": 28119,
+ "n_val": 200000,
+ "n_test": 596443,
+ "test": {
+  "pr_auc": 0.8479523168205818,
+  "roc_auc": 0.9812045834657378,
+  "prevalence": 0.19368824849985666,
+  "fpr_at_90_dr": 0.02140693131275745,
+  "fpr_at_95_dr": 0.022103514313221145,
+  "fpr_at_99_dr": 0.08972404916420437,
+  "threshold": 0.9464489817619324,
+  "test_fpr": 0.02018219284328546,
+  "detection_rate": 0.6789931096568679,
+  "precision": 0.8898872325460032,
+  "per_class_recall": {
+   "Analysis": 0.9829605963791267,
+   "Backdoor": 0.9841849148418491,
+   "DoS": 0.952758093650132,
+   "Exploits": 0.8784762795045571,
+   "Fuzzers": 0.7768134715025907,
+   "Generic": 0.5682302771855011,
+   "Reconnaissance": 0.9872043427685149,
+   "Shellcode": 0.9582542694497154,
+   "Worms": 0.7164179104477612
+  },
+  "per_class_count": {
+   "Analysis": 939,
+   "Backdoor": 822,
+   "DoS": 7197,
+   "Exploits": 17116,
+   "Fuzzers": 7720,
+   "Generic": 75978,
+   "Normal": 480919,
+   "Reconnaissance": 5158,
+   "Shellcode": 527,
+   "Worms": 67
+  }
+ },
+ "seen_fraction": 0.33167796419775236,
+ "unseen": {
+  "pr_auc": 0.670434917258248,
+  "roc_auc": 0.9805067912478972,
+  "prevalence": 0.07377777108796435,
+  "fpr_at_90_dr": 0.024888477195719474,
+  "fpr_at_95_dr": 0.03105845772154916,
+  "fpr_at_99_dr": 0.08193777474424917,
+  "threshold": 0.9464489817619324,
+  "test_fpr": 0.02290314105637217,
+  "detection_rate": 0.8088340303988575,
+  "precision": 0.7377415252923115,
+  "per_class_recall": {
+   "Analysis": 0.9771428571428571,
+   "Backdoor": 0.9661016949152542,
+   "DoS": 0.8227762803234502,
+   "Exploits": 0.8098060344827587,
+   "Fuzzers": 0.7554029150611493,
+   "Generic": 0.7678166137085792,
+   "Reconnaissance": 0.9855215531424811,
+   "Shellcode": 0.9594882729211087,
+   "Worms": 0.7301587301587301
+  },
+  "per_class_count": {
+   "Analysis": 175,
+   "Backdoor": 118,
+   "DoS": 1484,
+   "Exploits": 9280,
+   "Fuzzers": 5969,
+   "Generic": 8812,
+   "Normal": 369207,
+   "Reconnaissance": 3039,
+   "Shellcode": 469,
+   "Worms": 63
+  }
+ },
+ "fit_seconds": 21.47631659999024,
+ "seconds": 26.763569300062954
+}

@@ -1,0 +1,83 @@
+{
+ "protocol": "mixed",
+ "variant": "flow",
+ "model": "ttl_rule",
+ "seed": 2,
+ "n_fit": 300000,
+ "fit_attacks": 28125,
+ "n_val": 200000,
+ "n_test": 596443,
+ "test": {
+  "pr_auc": 0.9015625596439473,
+  "roc_auc": 0.9869049418221243,
+  "prevalence": 0.1934250213348132,
+  "fpr_at_90_dr": 0.024141715654075448,
+  "fpr_at_95_dr": 0.02947351354048009,
+  "fpr_at_99_dr": 0.02947351354048009,
+  "threshold": 0.8878208440999139,
+  "test_fpr": 0.0,
+  "detection_rate": 0.0,
+  "precision": 0.0,
+  "per_class_recall": {
+   "Analysis": 0.0,
+   "Backdoor": 0.0,
+   "DoS": 0.0,
+   "Exploits": 0.0,
+   "Fuzzers": 0.0,
+   "Generic": 0.0,
+   "Reconnaissance": 0.0,
+   "Shellcode": 0.0,
+   "Worms": 0.0
+  },
+  "per_class_count": {
+   "Analysis": 1020,
+   "Backdoor": 847,
+   "DoS": 7284,
+   "Exploits": 17007,
+   "Fuzzers": 7726,
+   "Generic": 75776,
+   "Normal": 481076,
+   "Reconnaissance": 5127,
+   "Shellcode": 519,
+   "Worms": 61
+  }
+ },
+ "seen_fraction": 0.33126048926720575,
+ "unseen": {
+  "pr_auc": 0.6899513870203674,
+  "roc_auc": 0.9821052185257326,
+  "prevalence": 0.07374926353528136,
+  "fpr_at_90_dr": 0.03388559720015483,
+  "fpr_at_95_dr": 0.03388559720015483,
+  "fpr_at_99_dr": 0.03388559720015483,
+  "threshold": 0.8878208440999139,
+  "test_fpr": 0.0,
+  "detection_rate": 0.0,
+  "precision": 0.0,
+  "per_class_recall": {
+   "Analysis": 0.0,
+   "Backdoor": 0.0,
+   "DoS": 0.0,
+   "Exploits": 0.0,
+   "Fuzzers": 0.0,
+   "Generic": 0.0,
+   "Reconnaissance": 0.0,
+   "Shellcode": 0.0,
+   "Worms": 0.0
+  },
+  "per_class_count": {
+   "Analysis": 199,
+   "Backdoor": 144,
+   "DoS": 1477,
+   "Exploits": 9227,
+   "Fuzzers": 6054,
+   "Generic": 8776,
+   "Normal": 369449,
+   "Reconnaissance": 3008,
+   "Shellcode": 473,
+   "Worms": 58
+  }
+ },
+ "fit_seconds": 0.5726919000735506,
+ "seconds": 3.7933371000690386
+}

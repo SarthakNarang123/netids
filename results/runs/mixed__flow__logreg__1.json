@@ -1,0 +1,83 @@
+{
+ "protocol": "mixed",
+ "variant": "flow",
+ "model": "logreg",
+ "seed": 1,
+ "n_fit": 300000,
+ "fit_attacks": 28026,
+ "n_val": 200000,
+ "n_test": 596443,
+ "test": {
+  "pr_auc": 0.9957268425949034,
+  "roc_auc": 0.998965753614025,
+  "prevalence": 0.19353064752205995,
+  "fpr_at_90_dr": 0.001771261899366545,
+  "fpr_at_95_dr": 0.005954101032612424,
+  "fpr_at_99_dr": 0.017908039907445328,
+  "threshold": 0.7844395041465759,
+  "test_fpr": 0.020190722496065596,
+  "detection_rate": 0.994160963354414,
+  "precision": 0.9219719124594273,
+  "per_class_recall": {
+   "Analysis": 0.9715157680569685,
+   "Backdoor": 0.9892215568862276,
+   "DoS": 0.9924549392203437,
+   "Exploits": 0.9955754822724323,
+   "Fuzzers": 0.9376955161626694,
+   "Generic": 0.999829109264907,
+   "Reconnaissance": 0.9976689976689976,
+   "Shellcode": 0.9963503649635036,
+   "Worms": 0.953125
+  },
+  "per_class_count": {
+   "Analysis": 983,
+   "Backdoor": 835,
+   "DoS": 7157,
+   "Exploits": 16951,
+   "Fuzzers": 7672,
+   "Generic": 76072,
+   "Normal": 481013,
+   "Reconnaissance": 5148,
+   "Shellcode": 548,
+   "Worms": 64
+  }
+ },
+ "seen_fraction": 0.3307340349371189,
+ "unseen": {
+  "pr_auc": 0.9522850825868262,
+  "roc_auc": 0.9961181616354728,
+  "prevalence": 0.0729722755956601,
+  "fpr_at_90_dr": 0.012246993649506823,
+  "fpr_at_95_dr": 0.01846777462505067,
+  "fpr_at_99_dr": 0.02519929739224429,
+  "threshold": 0.7844395041465759,
+  "test_fpr": 0.023226591001216053,
+  "detection_rate": 0.9792989803975419,
+  "precision": 0.7684599014035183,
+  "per_class_recall": {
+   "Analysis": 0.888268156424581,
+   "Backdoor": 0.9318181818181818,
+   "DoS": 0.9658862876254181,
+   "Exploits": 0.9927039093978003,
+   "Fuzzers": 0.928115552569701,
+   "Generic": 0.9984798877455566,
+   "Reconnaissance": 0.9967458509599739,
+   "Shellcode": 0.996039603960396,
+   "Worms": 0.9464285714285714
+  },
+  "per_class_count": {
+   "Analysis": 179,
+   "Backdoor": 132,
+   "DoS": 1495,
+   "Exploits": 9183,
+   "Fuzzers": 5954,
+   "Generic": 8552,
+   "Normal": 370050,
+   "Reconnaissance": 3073,
+   "Shellcode": 505,
+   "Worms": 56
+  }
+ },
+ "fit_seconds": 9.109429199947044,
+ "seconds": 13.545137999928556
+}

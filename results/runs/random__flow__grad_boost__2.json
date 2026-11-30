@@ -1,0 +1,83 @@
+{
+ "protocol": "random",
+ "variant": "flow",
+ "model": "grad_boost",
+ "seed": 2,
+ "n_fit": 300000,
+ "fit_attacks": 33310,
+ "n_val": 200000,
+ "n_test": 456018,
+ "test": {
+  "pr_auc": 0.9979569879645753,
+  "roc_auc": 0.9997389087803272,
+  "prevalence": 0.1112982382274384,
+  "fpr_at_90_dr": 6.415571084527617e-05,
+  "fpr_at_95_dr": 0.0013596075644518142,
+  "fpr_at_99_dr": 0.00706699830234119,
+  "threshold": 0.19806253167686644,
+  "test_fpr": 0.009638161790832642,
+  "detection_rate": 0.9962564526933838,
+  "precision": 0.9282908022764824,
+  "per_class_recall": {
+   "Analysis": 0.8907563025210085,
+   "Backdoor": 1.0,
+   "DoS": 0.9993569131832798,
+   "Exploits": 0.998370110330993,
+   "Fuzzers": 0.9704651735171056,
+   "Generic": 0.9999063641187304,
+   "Reconnaissance": 1.0,
+   "Shellcode": 1.0,
+   "Worms": 1.0
+  },
+  "per_class_count": {
+   "Analysis": 476,
+   "Backdoor": 465,
+   "DoS": 3110,
+   "Exploits": 7976,
+   "Fuzzers": 4063,
+   "Generic": 32039,
+   "Normal": 405264,
+   "Reconnaissance": 2331,
+   "Shellcode": 273,
+   "Worms": 21
+  }
+ },
+ "seen_fraction": 0.2011762693577885,
+ "unseen": {
+  "pr_auc": 0.9762485755749413,
+  "roc_auc": 0.9990660368661759,
+  "prevalence": 0.03609056819242447,
+  "fpr_at_90_dr": 0.0036026440274427494,
+  "fpr_at_95_dr": 0.006145854396222492,
+  "fpr_at_99_dr": 0.010392132850702444,
+  "threshold": 0.19806253167686644,
+  "test_fpr": 0.009831088682001873,
+  "detection_rate": 0.9862326005932912,
+  "precision": 0.7897429650383725,
+  "per_class_recall": {
+   "Analysis": 0.5445544554455446,
+   "Backdoor": 1.0,
+   "DoS": 0.9969650986342944,
+   "Exploits": 0.9970387243735763,
+   "Fuzzers": 0.9624759461193072,
+   "Generic": 0.9990458015267175,
+   "Reconnaissance": 1.0,
+   "Shellcode": 1.0,
+   "Worms": 1.0
+  },
+  "per_class_count": {
+   "Analysis": 101,
+   "Backdoor": 71,
+   "DoS": 659,
+   "Exploits": 4390,
+   "Fuzzers": 3118,
+   "Generic": 3144,
+   "Normal": 351131,
+   "Reconnaissance": 1397,
+   "Shellcode": 249,
+   "Worms": 18
+  }
+ },
+ "fit_seconds": 10.759192500030622,
+ "seconds": 17.591631400049664
+}

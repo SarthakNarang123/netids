@@ -1,0 +1,83 @@
+{
+ "protocol": "random",
+ "variant": "flow",
+ "model": "random_forest",
+ "seed": 2,
+ "n_fit": 300000,
+ "fit_attacks": 33310,
+ "n_val": 200000,
+ "n_test": 456018,
+ "test": {
+  "pr_auc": 0.9979877497626168,
+  "roc_auc": 0.9997549895189995,
+  "prevalence": 0.1112982382274384,
+  "fpr_at_90_dr": 7.896087488649374e-05,
+  "fpr_at_95_dr": 0.0012362311974416676,
+  "fpr_at_99_dr": 0.006691934146630345,
+  "threshold": 0.22220918969997638,
+  "test_fpr": 0.009583876189348178,
+  "detection_rate": 0.9967490247074122,
+  "precision": 0.9286986213353404,
+  "per_class_recall": {
+   "Analysis": 0.907563025210084,
+   "Backdoor": 1.0,
+   "DoS": 1.0,
+   "Exploits": 0.9987462387161484,
+   "Fuzzers": 0.973418656165395,
+   "Generic": 0.9999063641187304,
+   "Reconnaissance": 1.0,
+   "Shellcode": 1.0,
+   "Worms": 1.0
+  },
+  "per_class_count": {
+   "Analysis": 476,
+   "Backdoor": 465,
+   "DoS": 3110,
+   "Exploits": 7976,
+   "Fuzzers": 4063,
+   "Generic": 32039,
+   "Normal": 405264,
+   "Reconnaissance": 2331,
+   "Shellcode": 273,
+   "Worms": 21
+  }
+ },
+ "seen_fraction": 0.2011762693577885,
+ "unseen": {
+  "pr_auc": 0.976227483846455,
+  "roc_auc": 0.9990727718856296,
+  "prevalence": 0.03609056819242447,
+  "fpr_at_90_dr": 0.0034687908501385522,
+  "fpr_at_95_dr": 0.006123070876681353,
+  "fpr_at_99_dr": 0.010394980790645087,
+  "threshold": 0.22220918969997638,
+  "test_fpr": 0.010010508898388351,
+  "detection_rate": 0.9876777972160949,
+  "precision": 0.786969696969697,
+  "per_class_recall": {
+   "Analysis": 0.5643564356435643,
+   "Backdoor": 1.0,
+   "DoS": 1.0,
+   "Exploits": 0.9977220956719818,
+   "Fuzzers": 0.9663245670301476,
+   "Generic": 0.9990458015267175,
+   "Reconnaissance": 1.0,
+   "Shellcode": 1.0,
+   "Worms": 1.0
+  },
+  "per_class_count": {
+   "Analysis": 101,
+   "Backdoor": 71,
+   "DoS": 659,
+   "Exploits": 4390,
+   "Fuzzers": 3118,
+   "Generic": 3144,
+   "Normal": 351131,
+   "Reconnaissance": 1397,
+   "Shellcode": 249,
+   "Worms": 18
+  }
+ },
+ "fit_seconds": 20.902444900013506,
+ "seconds": 26.077241600025445
+}

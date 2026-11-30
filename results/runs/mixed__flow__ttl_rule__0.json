@@ -1,0 +1,101 @@
+{
+ "protocol": "mixed",
+ "variant": "flow",
+ "model": "ttl_rule",
+ "seed": 0,
+ "n_fit": 300000,
+ "fit_attacks": 28119,
+ "n_val": 200000,
+ "n_test": 596443,
+ "test": {
+  "pr_auc": 0.9013032636026006,
+  "roc_auc": 0.9868442037851364,
+  "prevalence": 0.19368824849985666,
+  "fpr_at_90_dr": 0.024253564529577745,
+  "fpr_at_95_dr": 0.029661959706312288,
+  "fpr_at_99_dr": 0.029661959706312288,
+  "threshold": 0.8893754957067485,
+  "test_fpr": 0.0,
+  "detection_rate": 0.0,
+  "precision": 0.0,
+  "per_class_recall": {
+   "Analysis": 0.0,
+   "Backdoor": 0.0,
+   "DoS": 0.0,
+   "Exploits": 0.0,
+   "Fuzzers": 0.0,
+   "Generic": 0.0,
+   "Reconnaissance": 0.0,
+   "Shellcode": 0.0,
+   "Worms": 0.0
+  },
+  "per_class_count": {
+   "Analysis": 939,
+   "Backdoor": 822,
+   "DoS": 7197,
+   "Exploits": 17116,
+   "Fuzzers": 7720,
+   "Generic": 75978,
+   "Normal": 480919,
+   "Reconnaissance": 5158,
+   "Shellcode": 527,
+   "Worms": 67
+  }
+ },
+ "seen_fraction": 0.33167796419775236,
+ "unseen": {
+  "pr_auc": 0.6880893065281168,
+  "roc_auc": 0.9819419786274304,
+  "prevalence": 0.07377777108796435,
+  "fpr_at_90_dr": 0.034305958446074966,
+  "fpr_at_95_dr": 0.034305958446074966,
+  "fpr_at_99_dr": 0.034305958446074966,
+  "threshold": 0.8893754957067485,
+  "test_fpr": 0.0,
+  "detection_rate": 0.0,
+  "precision": 0.0,
+  "per_class_recall": {
+   "Analysis": 0.0,
+   "Backdoor": 0.0,
+   "DoS": 0.0,
+   "Exploits": 0.0,
+   "Fuzzers": 0.0,
+   "Generic": 0.0,
+   "Reconnaissance": 0.0,
+   "Shellcode": 0.0,
+   "Worms": 0.0
+  },
+  "per_class_count": {
+   "Analysis": 175,
+   "Backdoor": 118,
+   "DoS": 1484,
+   "Exploits": 9280,
+   "Fuzzers": 5969,
+   "Generic": 8812,
+   "Normal": 369207,
+   "Reconnaissance": 3039,
+   "Shellcode": 469,
+   "Worms": 63
+  }
+ },
+ "pr_curve": {
+  "precision": [
+   0.19368824849985666,
+   0.879867780680442,
+   0.8899084691131451,
+   0.8899848840078973,
+   0.902154217837729,
+   1.0
+  ],
+  "recall": [
+   1.0,
+   1.0,
+   0.9989785672241266,
+   0.9989179737543714,
+   0.9309234444790693,
+   0.0
+  ]
+ },
+ "fit_seconds": 0.6946456999285147,
+ "seconds": 5.119581099948846
+}

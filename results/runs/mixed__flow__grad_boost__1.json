@@ -1,0 +1,83 @@
+{
+ "protocol": "mixed",
+ "variant": "flow",
+ "model": "grad_boost",
+ "seed": 1,
+ "n_fit": 300000,
+ "fit_attacks": 28026,
+ "n_val": 200000,
+ "n_test": 596443,
+ "test": {
+  "pr_auc": 0.9981193479632591,
+  "roc_auc": 0.9995402932023572,
+  "prevalence": 0.19353064752205995,
+  "fpr_at_90_dr": 0.00015592094184564657,
+  "fpr_at_95_dr": 0.002116366917318243,
+  "fpr_at_99_dr": 0.012708596233365834,
+  "threshold": 0.146494308897063,
+  "test_fpr": 0.020041038391893775,
+  "detection_rate": 0.9984146235813913,
+  "precision": 0.9228102204392771,
+  "per_class_recall": {
+   "Analysis": 0.9501525940996948,
+   "Backdoor": 1.0,
+   "DoS": 1.0,
+   "Exploits": 0.9984071736180756,
+   "Fuzzers": 0.9867049009384776,
+   "Generic": 0.9999474182353559,
+   "Reconnaissance": 1.0,
+   "Shellcode": 1.0,
+   "Worms": 0.984375
+  },
+  "per_class_count": {
+   "Analysis": 983,
+   "Backdoor": 835,
+   "DoS": 7157,
+   "Exploits": 16951,
+   "Fuzzers": 7672,
+   "Generic": 76072,
+   "Normal": 481013,
+   "Reconnaissance": 5148,
+   "Shellcode": 548,
+   "Worms": 64
+  }
+ },
+ "seen_fraction": 0.3307340349371189,
+ "unseen": {
+  "pr_auc": 0.9769874737190556,
+  "roc_auc": 0.9981031734542454,
+  "prevalence": 0.0729722755956601,
+  "fpr_at_90_dr": 0.0072206458586677475,
+  "fpr_at_95_dr": 0.012490204026482907,
+  "fpr_at_99_dr": 0.021405215511417375,
+  "threshold": 0.146494308897063,
+  "test_fpr": 0.02301040399945953,
+  "detection_rate": 0.9939235813107212,
+  "precision": 0.7727333386713642,
+  "per_class_recall": {
+   "Analysis": 0.7262569832402235,
+   "Backdoor": 1.0,
+   "DoS": 1.0,
+   "Exploits": 0.9970597843841882,
+   "Fuzzers": 0.9838763856231105,
+   "Generic": 0.999532273152479,
+   "Reconnaissance": 1.0,
+   "Shellcode": 1.0,
+   "Worms": 0.9821428571428571
+  },
+  "per_class_count": {
+   "Analysis": 179,
+   "Backdoor": 132,
+   "DoS": 1495,
+   "Exploits": 9183,
+   "Fuzzers": 5954,
+   "Generic": 8552,
+   "Normal": 370050,
+   "Reconnaissance": 3073,
+   "Shellcode": 505,
+   "Worms": 56
+  }
+ },
+ "fit_seconds": 11.302429899922572,
+ "seconds": 21.22794269991573
+}
