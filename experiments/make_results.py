@@ -143,9 +143,12 @@ def fig_inflation(s):
 
 
 def fig_per_class(s):
-    names = list(MODELS)
-    data = np.array([[get(s, "capture_ab", m)["per_class_recall"][c] for c in CLASSES]
-                     for m in names])
+    # At the January-calibrated threshold nearly everything alerts, so classes are compared
+    # at a true 1% February false-positive rate (see threshold_study.py).
+    names = list(MODELS)[:-1]  # the TTL rule has no operating point at or below 1% FPR
+    runs = read_json(RESULTS / "thresholds.json")["models"]
+    data = np.array([[np.mean([r["per_class_recall"][c] for r in runs[m]["oracle"]])
+                      for c in CLASSES] for m in names])
     counts = read_json(RESULTS / "dataset.json")["class_by_capture"]
     fig, ax = plt.subplots(figsize=(6.8, 3.0))
     ax.imshow(data, cmap="Blues", vmin=0, vmax=1, aspect="auto")
@@ -158,7 +161,7 @@ def fig_per_class(s):
                   fontsize=6.8, rotation=35, ha="right")
     ax.set_yticks(range(len(names)), [MODELS[m][0] for m in names])
     ax.grid(False)
-    ax.set_title("Recall on February by class, threshold set for 1% FPR on January validation\n"
+    ax.set_title("Train January, test February: recall by class at a true 1% test FPR\n"
                  "(under each class: flows in January / February)", fontsize=9)
     fig.savefig(FIGURES / "per_class_recall.png")
     plt.close(fig)
@@ -251,16 +254,18 @@ def fig_pipeline():
     box(3.2, 2.7, "Encoder", "drop IPs, ports, time\nstatistics from fit rows only")
     box(6.3, 2.7, "Detectors", "LogReg · RF · boosting\niForest · autoencoder")
     box(9.4, 2.7, "Scores", "higher = more\nsuspicious", w=2.4)
-    box(3.2, 0.4, "February capture", "weeks later\nnever seen in training", fill="#dde6f5")
-    box(6.3, 0.4, "Threshold", "99th percentile of\nbenign validation scores")
+    box(3.2, 0.4, "Threshold", "99th percentile of\nbenign validation scores")
+    box(6.3, 0.4, "February capture", "weeks later\nnever seen in training", fill="#dde6f5")
     box(9.4, 0.4, "Report", "PR-AUC, FPR@95\nper-class recall, test FPR", w=2.4)
     arrow((2.65, 3.45), (3.15, 3.45))
     arrow((5.75, 3.45), (6.25, 3.45))
     arrow((8.85, 3.45), (9.35, 3.45))
-    arrow((2.4, 1.95), (6.3, 1.7))
-    arrow((5.0, 1.95), (6.6, 2.65))
+    arrow((1.35, 2.65), (1.35, 1.95))
+    arrow((2.65, 1.15), (3.15, 1.15))
+    arrow((7.55, 1.95), (7.55, 2.65))
     arrow((10.6, 2.65), (10.6, 1.95))
-    arrow((8.85, 1.15), (9.35, 1.15))
+    ax.plot([4.45, 4.45, 10.0], [0.37, 0.12, 0.12], color="#5a6270", lw=1)
+    arrow((10.0, 0.12), (10.0, 0.37))
     fig.savefig(FIGURES / "pipeline.png")
     plt.close(fig)
 
