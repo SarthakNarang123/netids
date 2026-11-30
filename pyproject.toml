@@ -1,0 +1,9 @@
+[project]
+name = "netids"
+version = "0.1.0"
+description = "Network intrusion detection on UNSW-NB15 with capture-based evaluation"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

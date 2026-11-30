@@ -1,0 +1,112 @@
+{
+ "rows": 2280090,
+ "published_rows": 2540044,
+ "columns": [
+  "srcip",
+  "sport",
+  "dstip",
+  "dsport",
+  "proto",
+  "state",
+  "dur",
+  "sbytes",
+  "dbytes",
+  "sttl",
+  "dttl",
+  "sloss",
+  "dloss",
+  "service",
+  "Sload",
+  "Dload",
+  "Spkts",
+  "Dpkts",
+  "swin",
+  "dwin",
+  "stcpb",
+  "dtcpb",
+  "smeansz",
+  "dmeansz",
+  "trans_depth",
+  "res_bdy_len",
+  "Sjit",
+  "Djit",
+  "Stime",
+  "Ltime",
+  "Sintpkt",
+  "Dintpkt",
+  "tcprtt",
+  "synack",
+  "ackdat",
+  "is_sm_ips_ports",
+  "ct_state_ttl",
+  "ct_flw_http_mthd",
+  "is_ftp_login",
+  "ct_ftp_cmd",
+  "ct_srv_src",
+  "ct_srv_dst",
+  "ct_dst_ltm",
+  "ct_src_ltm",
+  "ct_src_dport_ltm",
+  "ct_dst_sport_ltm",
+  "ct_dst_src_ltm",
+  "attack_cat",
+  "label"
+ ],
+ "by_day": {
+  "2015-01-22": {
+   "rows": 1052863,
+   "attacks": 22215
+  },
+  "2015-01-23": {
+   "rows": 34340,
+   "attacks": 0
+  },
+  "2015-02-18": {
+   "rows": 1192887,
+   "attacks": 230537
+  }
+ },
+ "class_by_capture": {
+  "Analysis": [
+   526,
+   1948
+  ],
+  "Backdoor": [
+   534,
+   1702
+  ],
+  "DoS": [
+   1167,
+   14451
+  ],
+  "Exploits": [
+   5409,
+   33981
+  ],
+  "Fuzzers": [
+   5051,
+   15448
+  ],
+  "Generic": [
+   7522,
+   151639
+  ],
+  "Normal": [
+   1064988,
+   962350
+  ],
+  "Reconnaissance": [
+   1759,
+   10176
+  ],
+  "Shellcode": [
+   223,
+   1066
+  ],
+  "Worms": [
+   24,
+   126
+  ]
+ },
+ "exact_duplicate_rows": 695831
+}
