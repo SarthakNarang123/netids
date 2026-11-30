@@ -32,3 +32,5 @@ cross-dataset test (CIC-IDS2017); recalibration on a few labelled February flows
 
 **Publishing.** The permission check blocked the command that included creating the GitHub
 repository; publishing waits for the owner's approval.
+
+Update: the repository was later published from the orchestrator session.

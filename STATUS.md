@@ -1,14 +1,7 @@
 # netids status (2026-11-30)
 
-Repo: NOT PUBLISHED. All work is committed locally on `main`. The permission check blocked the
-command that included creating the GitHub repository; publishing needs the owner's approval.
-The README, report and one-pager already carry the intended URL
-https://github.com/SarthakNarang123/netids.
-
-To publish after approval (from `netids/`):
-
-    gh repo create SarthakNarang123/netids --public --source . --push --description "Network intrusion detection on UNSW-NB15 with capture-based evaluation"
-    gh repo edit SarthakNarang123/netids --add-topic intrusion-detection --add-topic unsw-nb15 --add-topic machine-learning --add-topic anomaly-detection --add-topic cybersecurity --add-topic data-leakage
+Repo: https://github.com/SarthakNarang123/netids (public). Created and first pushed from the
+orchestrator session; checked here: visibility public, `main` at bf839ef.
 
 ## Headline results (train January, test February, 3 seeds)
 - Gradient boosting PR-AUC 0.995, FPR at 95% detection 0.66%.
